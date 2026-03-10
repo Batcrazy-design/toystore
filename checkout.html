@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout | Playland Toys</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: "Nunito", sans-serif; background: #F8F9FA; }
+    .font-display { font-family: "Fredoka One", cursive; }
+  </style>
+</head>
+<body class="min-h-screen text-gray-800">
+
+  <header class="bg-white shadow-sm">
+    <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+      <a href="index.html" class="text-2xl font-display text-gray-900">
+        Playland<span class="text-pink-500">Toys</span>
+      </a>
+      <a href="index.html" class="text-pink-500 font-semibold hover:underline">← Back to Store</a>
+    </div>
+  </header>
+
+  <main class="container mx-auto px-4 py-10">
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+      <div class="lg:col-span-2 bg-white rounded-2xl shadow-sm p-6">
+        <h1 class="text-3xl font-display mb-6">Checkout</h1>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+          <input type="text" placeholder="First Name" class="border rounded-xl px-4 py-3">
+          <input type="text" placeholder="Last Name" class="border rounded-xl px-4 py-3">
+          <input type="email" placeholder="Email Address" class="border rounded-xl px-4 py-3 md:col-span-2">
+          <input type="text" placeholder="Phone Number" class="border rounded-xl px-4 py-3 md:col-span-2">
+          <input type="text" placeholder="Street Address" class="border rounded-xl px-4 py-3 md:col-span-2">
+          <input type="text" placeholder="City" class="border rounded-xl px-4 py-3">
+          <input type="text" placeholder="Postal Code" class="border rounded-xl px-4 py-3">
+        </div>
+
+        <h2 class="text-xl font-semibold mb-4">Payment Method</h2>
+        <div class="space-y-3 mb-8">
+          <label class="flex items-center gap-3 border rounded-xl p-4">
+            <input type="radio" name="payment" checked>
+            <span>Credit / Debit Card</span>
+          </label>
+          <label class="flex items-center gap-3 border rounded-xl p-4">
+            <input type="radio" name="payment">
+            <span>Instant EFT</span>
+          </label>
+          <label class="flex items-center gap-3 border rounded-xl p-4">
+            <input type="radio" name="payment">
+            <span>PayFast</span>
+          </label>
+        </div>
+
+        <button id="place-order-btn" class="w-full bg-pink-500 text-white font-semibold py-4 rounded-xl hover:bg-pink-600 transition">
+          Place Order
+        </button>
+
+        <p class="text-sm text-gray-500 mt-4">
+          Demo checkout page for store preview. No real payment is processed.
+        </p>
+      </div>
+
+      <aside class="bg-white rounded-2xl shadow-sm p-6 h-fit">
+        <h2 class="text-xl font-semibold mb-4">Order Summary</h2>
+        <div class="space-y-4 border-b pb-4 mb-4">
+          <div class="flex justify-between">
+            <span>Magnetic Building Blocks</span>
+            <span>R 349.99</span>
+          </div>
+          <div class="flex justify-between">
+            <span>Junior Art Easel</span>
+            <span>R 189.99</span>
+          </div>
+        </div>
+
+        <div class="space-y-2">
+          <div class="flex justify-between">
+            <span>Subtotal</span>
+            <span>R 539.98</span>
+          </div>
+          <div class="flex justify-between">
+            <span>Delivery</span>
+            <span>R 75.00</span>
+          </div>
+          <div class="flex justify-between font-bold text-lg pt-2 border-t">
+            <span>Total</span>
+            <span>R 614.98</span>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <script>
+    document.getElementById("place-order-btn").addEventListener("click", function () {
+      alert("Demo order placed successfully! This is only a preview checkout.");
+    });
+  </script>
+</body>
+</html>
